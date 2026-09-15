@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Jersey Sport KE
 
-## Getting Started
+A Kenyan football jersey storefront prototype built with Next.js, React, TypeScript, and Tailwind CSS. Browse a sample catalogue, explore jersey details and sizes, and view example match listings.
 
-First, run the development server:
+## Features
 
-```bash
+- Product catalogue and category filtering.
+- Jersey detail pages with size selection and stock displays.
+- Match cards, countdowns, reviews, and responsive navigation.
+- About, contact, and FAQ pages.
+- JSON endpoints at `/api/products` and `/api/matches`, backed by bundled sample data.
+
+## Project status
+
+This is a storefront prototype. Product, stock, review, and fixture data are examples in `src/lib/data.ts`. The add-to-cart interaction displays local feedback; it does not create a persistent order. The contact form displays a confirmation without sending a message. Checkout, payment processing, and a persistent database are not implemented.
+
+This repository preserves the initial implementation. [JerseySport_KE](https://github.com/Tonnybraxton/JerseySport_KE) contains a separate iteration with additional storefront components and product images.
+
+## Run locally
+
+Use a Node.js version compatible with the Next.js version pinned in [package.json](package.json), plus npm.
+
+```sh
+git clone https://github.com/Tonnybraxton/JerseySportKE.git
+cd JerseySportKE
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run lint` | Run ESLint |
+| `npm run build` | Create a production build |
+| `npm start` | Serve a completed build |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Source guide
 
-## Learn More
+| Path | Contents |
+| --- | --- |
+| [src/app](src/app) | Pages and JSON route handlers |
+| [src/components](src/components) | Storefront interface components |
+| [src/lib/data.ts](src/lib/data.ts) | Sample catalogue, fixtures, and reviews |
+| [src/lib/types.ts](src/lib/types.ts) | Shared data types |
+| [public](public) | Static assets |
 
-To learn more about Next.js, take a look at the following resources:
+## Contributing
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Describe the problem and reproduction steps in an issue. For a pull request, keep the change focused, include screenshots for interface changes, and report the lint/build checks you ran. Follow [AGENTS.md](AGENTS.md) when using coding assistants.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+No project license file is currently included.
